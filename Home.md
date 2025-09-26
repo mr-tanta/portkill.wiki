@@ -1,5 +1,3 @@
-# PortKill Wiki
-
 Welcome to the comprehensive PortKill documentation! PortKill is a lightweight, zero-dependency port management tool that follows the Unix philosophy of "do one thing and do it well."
 
 ## Quick Navigation
